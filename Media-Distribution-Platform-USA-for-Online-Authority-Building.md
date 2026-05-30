@@ -98,4 +98,3 @@
 <p class="title" style="text-align: justify;"><strong><a href="https://www.prbusinesswires.com/premium-crypto-press-release-distribution-for-instant-media-coverage">Premium Crypto Press Release Distribution for Instant Media Coverage</a></strong></p>
 <p class="title" style="text-align: justify;"><strong><a href="https://www.prbusinesswires.com/premium-news-distribution-service-for-businesses-startups-and-agencies">Premium News Distribution Service for Businesses Startups and Agencies</a></strong></p>
 </div>
-<p style="text-align: justify;"><iframe style="border: 0;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52938394.04350317!2d-161.92225315781042!3d35.91997508297217!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54eab584e432360b%3A0x1c3bb99243deb742!2sUnited%20States!5e0!3m2!1sen!2sus!4v1780124247783!5m2!1sen!2sus" width="600" height="450" allowfullscreen="allowfullscreen"></iframe></p>
